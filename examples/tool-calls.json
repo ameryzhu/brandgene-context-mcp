@@ -1,0 +1,62 @@
+[
+  {
+    "request": {
+      "name": "get_brand_context",
+      "arguments": { "name": "Trail Supply" }
+    },
+    "structuredContentExcerpt": {
+      "status": "found",
+      "brand": {
+        "id": "example-brand",
+        "name": "Trail Supply",
+        "brandTone": ["practical", "friendly"],
+        "brandColors": ["#29463F", "#F3E8D2"],
+        "assets": { "logo": "https://example.com/logo.png", "referenceImages": [] }
+      }
+    }
+  },
+  {
+    "request": {
+      "name": "get_product_context",
+      "arguments": { "id": "example-product" }
+    },
+    "structuredContentExcerpt": {
+      "status": "found",
+      "product": {
+        "id": "example-product",
+        "name": "Trail Soap",
+        "sellingPoints": ["Compact travel bar"],
+        "currency": "USD",
+        "currentPrice": "12.5",
+        "assets": [{ "url": "https://example.com/trail-soap.jpg", "thumbnailUrl": null, "type": "main" }]
+      }
+    }
+  },
+  {
+    "request": {
+      "name": "get_campaign_context",
+      "arguments": { "name": "Spring Launch" }
+    },
+    "structuredContentExcerpt": {
+      "status": "found",
+      "campaign": {
+        "id": "example-campaign",
+        "name": "Spring Launch",
+        "platforms": ["instagram"],
+        "targetAudience": { "tags": ["weekend hikers"] },
+        "selectedAngles": [{ "id": "example-angle", "name": "Pack light" }]
+      }
+    }
+  },
+  {
+    "request": {
+      "name": "get_campaign_context",
+      "arguments": {}
+    },
+    "structuredContentExcerpt": {
+      "status": "select_record",
+      "candidates": [{ "id": "example-campaign", "name": "Spring Launch" }],
+      "hasMore": false
+    }
+  }
+]

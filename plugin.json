@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brandgene-context",
+  "version": "1.0.0",
+  "description": "Use your saved BrandGene brands, products, and campaign assets in AI conversations.",
+  "author": { "name": "BrandGene", "url": "https://brandgene.io" },
+  "homepage": "https://brandgene.io/brandgene-mcp",
+  "repository": "https://github.com/ameryzhu/brandgene-context-mcp",
+  "license": "MIT",
+  "keywords": ["branding", "marketing", "campaigns"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BrandGene Context",
+        "shortDescription": "Use your brand and campaigns",
+        "longDescription": "Read your saved BrandGene brand guidelines, product details, campaign briefs, and linked assets. Use that context to write campaign copy and review creative work. A BrandGene account is required. The connector provides read-only access.",
+        "developerName": "BrandGene",
+        "category": "Productivity",
+        "capabilities": ["Read brand guidelines", "Read product context", "Read campaign briefs and assets"],
+        "websiteURL": "https://brandgene.io/brandgene-mcp",
+        "supportURL": "https://brandgene.io/faq",
+        "privacyPolicyURL": "https://brandgene.io/privacy#ai-connectors",
+        "termsOfServiceURL": "https://brandgene.io/terms",
+        "defaultPrompt": [
+          "Read my latest BrandGene campaign and draft three ad variants.",
+          "Read my BrandGene brand guidelines and summarize the tone of voice.",
+          "List my recent BrandGene products."
+        ],
+        "composerIcon": "./assets/brandgene.png",
+        "logo": "./assets/brandgene.png"
+      }
+    }
+  }
+}

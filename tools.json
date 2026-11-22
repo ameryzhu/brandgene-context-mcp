@@ -1,0 +1,14 @@
+{
+  "get_brand_context": {
+    "title": "Read brand context",
+    "description": "Read a saved BrandGene brand's voice, style, colors, and assets. Omit the selector to list recent brands."
+  },
+  "get_product_context": {
+    "title": "Read product context",
+    "description": "Read a saved BrandGene product's description, selling points, price, and images. Omit the selector to list recent products."
+  },
+  "get_campaign_context": {
+    "title": "Read campaign context",
+    "description": "Read a saved BrandGene campaign's objective, audience, channels, creative copy and linked assets. Omit the selector to list recent campaigns."
+  }
+}
