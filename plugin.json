@@ -1,30 +1,35 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "brandgene-context",
-  "version": "1.0.0",
-  "description": "Use your saved BrandGene brands, products, and campaign assets in AI conversations.",
+  "version": "1.1.0",
+  "description": "Connect your BrandGene brand DNA, products, campaigns, and branded ad image generation to AI clients.",
   "author": { "name": "BrandGene", "url": "https://brandgene.io" },
   "homepage": "https://brandgene.io/brandgene-mcp",
   "repository": "https://github.com/ameryzhu/brandgene-context-mcp",
   "license": "MIT",
-  "keywords": ["branding", "marketing", "campaigns"],
+  "keywords": ["branding", "marketing", "campaigns", "mcp", "ecommerce", "ad-creative"],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "BrandGene Context",
-        "shortDescription": "Use your brand and campaigns",
-        "longDescription": "Read your saved BrandGene brand guidelines, product details, campaign briefs, and linked assets. Use that context to write campaign copy and review creative work. A BrandGene account is required. The connector provides read-only access.",
+        "shortDescription": "Use your brand, products, and ad creative",
+        "longDescription": "Read and update your saved BrandGene brand guidelines, pull product selling points and campaign briefs, check credits, and generate on-brand ad images using your real product photos and brand logo. A BrandGene account is required. Access is scoped separately across read, brand write, and credit-based image generation.",
         "developerName": "BrandGene",
         "category": "Productivity",
-        "capabilities": ["Read brand guidelines", "Read product context", "Read campaign briefs and assets"],
+        "capabilities": [
+          "Read brand guidelines, products, and campaign briefs",
+          "Assemble unified marketing briefs in one call",
+          "Create or update brand guidelines",
+          "Generate branded ad images with real product photos and logo"
+        ],
         "websiteURL": "https://brandgene.io/brandgene-mcp",
         "supportURL": "https://brandgene.io/faq",
         "privacyPolicyURL": "https://brandgene.io/privacy#ai-connectors",
         "termsOfServiceURL": "https://brandgene.io/terms",
         "defaultPrompt": [
-          "Read my latest BrandGene campaign and draft three ad variants.",
+          "Fetch my BrandGene marketing brief for our latest product, write three Instagram ad angles, and generate a 4:5 branded ad image.",
           "Read my BrandGene brand guidelines and summarize the tone of voice.",
-          "List my recent BrandGene products."
+          "List my recent BrandGene products and campaigns."
         ],
         "composerIcon": "./assets/brandgene.png",
         "logo": "./assets/brandgene.png"
