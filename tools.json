@@ -19,6 +19,10 @@
     "title": "Create or update brand context",
     "description": "Create a new BrandGene brand profile or update an existing brand's voice, colors, style guide, values, and active status."
   },
+  "upsert_product_context": {
+    "title": "Create or update product context",
+    "description": "Create a new BrandGene product or update an existing product's description, selling points, price, promo badge, purchase URL, and product photo URLs."
+  },
   "get_account_credits": {
     "title": "Check account credits and pricing",
     "description": "Check your BrandGene credit balance, active subscription, ad image credit pricing, and top-up link."

@@ -53,6 +53,7 @@ For staging, replace `https://brandgene.io` with the staging origin. This GitHub
 | `get_marketing_brief` | `brandgene.context.read` | Free | Unified marketing brief: active/selected brand DNA, linked product, campaign, and recent items |
 | `get_account_credits` | `brandgene.context.read` | Free | Credit balance, active subscription, ad image credit pricing, and top-up URL |
 | `upsert_brand_context` | `brandgene.context.write` | Free | Create or update a brand's guidelines, colors, tone, values, aesthetics, and active status |
+| `upsert_product_context` | `brandgene.context.write` | Free | Create or update a product's description, selling points, pricing, promo badge, storefront link, and product photos |
 | `generate_ad_image` | `brandgene.generate` | Credits (6c 1K / 9c 2K / 19c 4K) | Generate a branded ad image with real product photos and brand logo attached automatically as visual references |
 
 Pass `name` or `id` to select a record. With neither argument, read tools list up to ten recent records. If the name matches multiple records, the tool returns candidates so you can choose by ID. Asset references are HTTPS links.
